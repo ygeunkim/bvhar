@@ -157,7 +157,7 @@ def concat_params(record: pd.DataFrame, param_names: str, chain = True):
     res = {}
     # n_chains = record['_chain'].nunique()
     for _name in param_names:
-        param_columns = [col for col in record.columns if col.startswith(_name)]
+        param_columns = [col for col in record.columns if col.startswith(f"{_name}[")]
         if chain:
             param_record = record[param_columns + ['_chain']]
             param_record_chain = [df for _, df in param_record.groupby('_chain')]
