@@ -68,6 +68,7 @@ find_or_fetch_package(
     "3.4.1"
 )
 # boost
+set(BOOST_INCLUDE_LIBRARIES random math accumulators optional)
 find_or_fetch_package(
     Boost
     1.84.0
