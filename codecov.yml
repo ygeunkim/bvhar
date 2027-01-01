@@ -13,14 +13,14 @@ coverage:
         threshold: 1%
         informational: true
 
-codecov:
-  token: token
+# codecov:
+#   token: token
 
 flags:
   r-package:
     default: true
     paths:
-      - .
+      - "."
   python:
     paths:
       - python
