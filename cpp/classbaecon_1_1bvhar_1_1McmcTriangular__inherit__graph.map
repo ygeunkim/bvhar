@@ -1,11 +1,11 @@
 <map id="baecon::bvhar::McmcTriangular" name="baecon::bvhar::McmcTriangular">
-<area shape="rect" id="Node000001" title="Corrected Triangular Algorithm (CTA)" alt="" coords="89,152,314,177"/>
-<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1McmcReg.html" title="MCMC for homoskedastic LDLT parameterization." alt="" coords="5,225,192,251"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="175,187,117,227,114,223,172,183"/>
-<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcSv.html" title="MCMC for stochastic volatility." alt="" coords="217,225,394,251"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="231,183,290,223,287,227,228,187"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html" title="Base class for MCMC algorithm." alt="" coords="106,79,297,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,118,204,152,199,152,199,118"/>
-<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1RngState.html" title="RNG state." alt="" coords="111,5,292,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="204,44,204,79,199,79,199,44"/>
+<area shape="rect" id="Node000001" title="Corrected Triangular Algorithm (CTA)." alt="" coords="88,157,313,184"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1McmcReg.html" title="MCMC for homoskedastic LDLT parameterization." alt="" coords="5,232,191,260"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="172,193,118,234,115,230,167,194"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcSv.html" title="MCMC for stochastic volatility." alt="" coords="215,232,392,260"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="232,191,288,232,282,232,231,196"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html" title="Base class for MCMC algorithm." alt="" coords="106,81,295,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="202,122,203,157,198,155,199,127"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1RngState.html" title="RNG state." alt="" coords="110,5,291,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="202,46,203,81,198,80,199,51"/>
 </map>

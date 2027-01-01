@@ -1,6 +1,5 @@
 <map id="baecon::bvhar::GlInits::GlInits" name="baecon::bvhar::GlInits::GlInits">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,169,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="217,29,355,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,39,204,39,204,45,170,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="253,31,247,21,250,11,264,5,286,3,313,6,324,15,321,19,311,11,286,8,265,10,254,15,252,20,258,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,169,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a4fee6fd79edfdab7a77a6c0a4cf1ec65" title=" " alt="" coords="217,14,399,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,25,204,27,198,28,169,30"/>
 </map>

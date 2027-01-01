@@ -8,5 +8,5 @@ var ols_8h =
     [ "baecon::bvhar::OlsInterface", "classbaecon_1_1bvhar_1_1OlsInterface.html", "classbaecon_1_1bvhar_1_1OlsInterface" ],
     [ "baecon::bvhar::OlsVar", "classbaecon_1_1bvhar_1_1OlsVar.html", "classbaecon_1_1bvhar_1_1OlsVar" ],
     [ "baecon::bvhar::OlsVhar", "classbaecon_1_1bvhar_1_1OlsVhar.html", "classbaecon_1_1bvhar_1_1OlsVhar" ],
-    [ "initialize_ols", "ols_8h.html#ab50c6936ac11b6e9bcb72267d3c58b19", null ]
+    [ "baecon::bvhar::initialize_ols", "namespacebaecon_1_1bvhar.html#ab50c6936ac11b6e9bcb72267d3c58b19", null ]
 ];

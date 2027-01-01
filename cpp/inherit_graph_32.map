@@ -1,7 +1,7 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classbaecon_1_1bvhar_1_1OlsInterface.html" title=" " alt="" coords="5,31,207,56"/>
-<area shape="rect" id="Node000001" href="$classbaecon_1_1bvhar_1_1OlsVar.html" title=" " alt="" coords="259,5,423,31"/>
-<area shape="poly" id="edge77_Node000000_Node000001" title=" " alt="" coords="220,28,259,24,260,29,221,34"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1OlsVhar.html" title=" " alt="" coords="255,55,428,80"/>
-<area shape="poly" id="edge78_Node000000_Node000002" title=" " alt="" coords="220,52,255,56,254,61,220,58"/>
+<area shape="rect" id="Node000000" href="$classbaecon_1_1bvhar_1_1OlsInterface.html" title=" " alt="" coords="5,32,206,60"/>
+<area shape="rect" id="Node000001" href="$classbaecon_1_1bvhar_1_1OlsVar.html" title=" " alt="" coords="258,5,422,33"/>
+<area shape="poly" id="edge91_Node000000_Node000001" title=" " alt="" coords="221,30,260,28,255,29,222,35"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1OlsVhar.html" title=" " alt="" coords="254,57,426,85"/>
+<area shape="poly" id="edge92_Node000000_Node000002" title=" " alt="" coords="221,56,256,62,251,62,221,61"/>
 </map>

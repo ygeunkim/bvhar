@@ -1,5 +1,8 @@
 <map id="baecon::bvhar::dl_mn_sparsity" name="baecon::bvhar::dl_mn_sparsity">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,168,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ac9248c352d5f64ac9b9595197784a9e6" title=" " alt="" coords="216,5,359,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,23,202,23,202,28,169,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,167,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="470,5,611,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,25,455,25,454,30,167,30"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="215,39,422,67"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,34,202,40,197,40,167,39"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="422,38,452,38,457,37,423,44"/>
 </map>

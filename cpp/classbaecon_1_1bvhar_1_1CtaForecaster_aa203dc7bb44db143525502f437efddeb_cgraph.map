@@ -1,0 +1,5 @@
+<map id="baecon::bvhar::CtaForecaster::initLagged" name="baecon::bvhar::CtaForecaster::initLagged">
+<area shape="rect" id="Node000001" title="Initialize lagged predictors &#39;point_forecast&#39;, &#39;last_pvec&#39; and &#39;tmp_vec&#39;." alt="" coords="5,5,217,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ad28d9a32c761f73680ee1a06619faa6b" title=" " alt="" coords="265,5,446,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,25,252,28,246,28,217,30"/>
+</map>

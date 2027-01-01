@@ -1,0 +1,7 @@
+<map id="baecon::bvhar::CtaFactorNormalForecaster::CtaFactorNormalForecaster" name="baecon::bvhar::CtaFactorNormalForecaster::CtaFactorNormalForecaster">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,260,67"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaFactorForecaster.html#a2d288c4f5a5188c00507ba69f7723949" title=" " alt="" coords="308,14,534,58"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="260,34,295,36,289,36,260,39"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1CtaExogenForecaster.html#a749d9aaa16a9f094ac1aa356d370c1ac" title=" " alt="" coords="582,14,816,58"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="534,34,569,36,564,36,534,39"/>
+</map>

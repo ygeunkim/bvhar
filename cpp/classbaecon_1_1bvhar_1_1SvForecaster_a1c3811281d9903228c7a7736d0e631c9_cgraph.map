@@ -1,6 +1,13 @@
 <map id="baecon::bvhar::SvForecaster::SvForecaster" name="baecon::bvhar::SvForecaster::SvForecaster">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,212,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="260,29,397,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,39,246,39,246,45,212,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="293,31,285,21,289,11,304,5,329,3,359,6,371,15,368,20,357,11,329,8,305,10,293,15,290,20,297,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,83,211,128"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaForecaster.html#a782fe58faeec0c4f8a15ba344fdc92c6" title=" " alt="" coords="259,52,470,97"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,91,246,89,241,90,212,96"/>
+<area shape="rect" id="Node000006" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="296,121,432,149"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="211,115,283,125,278,126,211,120"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1BayesForecaster.html#abd4117035049e31ce4581d3885fce289" title=" " alt="" coords="518,5,747,67"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="470,57,505,54,500,55,471,62"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1CtaForecaster.html#aa203dc7bb44db143525502f437efddeb" title="Initialize lagged predictors &#39;point_forecast&#39;, &#39;last_pvec&#39; and &#39;tmp_vec&#39;." alt="" coords="527,91,738,136"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="471,87,515,96,509,96,471,93"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#ad28d9a32c761f73680ee1a06619faa6b" title=" " alt="" coords="795,91,977,136"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="739,111,782,113,777,114,739,116"/>
 </map>

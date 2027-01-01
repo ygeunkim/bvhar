@@ -1,22 +1,33 @@
 <map id="baecon::bvhar::DlUpdater::updateImpactPrec" name="baecon::bvhar::DlUpdater::updateImpactPrec">
-<area shape="rect" id="Node000001" title="Draw precision of contemporaneous coefficient based on each shrinkage priors." alt="" coords="5,101,193,141"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a6c3c48c71628e44cf35f6df65068935a" title=" " alt="" coords="253,5,411,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,99,240,55,259,48,261,53,242,60,144,104"/>
-<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a31b50ca3f8bb822fa2d0efa6ce2c9262" title=" " alt="" coords="241,69,423,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,106,227,101,228,106,194,111"/>
-<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#aafb91e0b2d453f44db5fd7bdbf6a4980" title=" " alt="" coords="243,198,421,223"/>
-<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="142,139,242,183,269,192,267,197,240,188,140,144"/>
-<area shape="rect" id="Node000009" href="$namespacebaecon_1_1bvhar.html#a96055d0d67b0ef0ce25216b42c0b9f36" title=" " alt="" coords="246,133,418,173"/>
-<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="194,132,233,137,232,142,193,137"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a374a80c12987b6754b05fe2ada3080bc" title=" " alt="" coords="471,13,687,38"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="412,23,457,23,457,28,412,28"/>
-<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#af7bc4252ab994b7a89c6924961f852cc" title=" " alt="" coords="492,141,665,166"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="411,107,516,135,515,140,409,112"/>
-<area shape="rect" id="Node000006" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="735,170,872,195"/>
-<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="666,162,721,169,721,175,665,167"/>
-<area shape="poly" id="edge6_Node000006_Node000006" title=" " alt="" coords="767,172,759,162,763,152,778,146,803,143,835,147,847,157,844,161,833,152,803,149,779,151,767,156,764,161,771,168"/>
-<area shape="rect" id="Node000008" href="$namespacebaecon_1_1bvhar.html#aebaafb66c81b30da5c6e5e168ad8f311" title=" " alt="" coords="505,191,652,231"/>
-<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="421,208,491,208,491,213,421,213"/>
-<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="652,199,720,190,721,196,652,204"/>
-<area shape="poly" id="edge11_Node000009_Node000005" title=" " alt="" coords="418,151,478,151,478,156,418,156"/>
+<area shape="rect" id="Node000001" title="Draw precision of contemporaneous coefficient based on each shrinkage priors." alt="" coords="5,189,193,234"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a6c3c48c71628e44cf35f6df65068935a" title=" " alt="" coords="252,49,410,94"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="136,186,281,99,278,104,139,191"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#a31b50ca3f8bb822fa2d0efa6ce2c9262" title=" " alt="" coords="241,288,421,332"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="149,231,242,273,258,281,253,281,240,278,148,237"/>
+<area shape="rect" id="Node000010" href="$namespacebaecon_1_1bvhar.html#aafb91e0b2d453f44db5fd7bdbf6a4980" title=" " alt="" coords="242,167,420,194"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="192,196,229,193,224,195,194,201"/>
+<area shape="rect" id="Node000013" href="$namespacebaecon_1_1bvhar.html#a96055d0d67b0ef0ce25216b42c0b9f36" title=" " alt="" coords="245,218,416,263"/>
+<area shape="poly" id="edge17_Node000001_Node000013" title=" " alt="" coords="193,220,232,227,227,228,193,226"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#aa2fc64d45215414c452602b743f29a81" title=" " alt="" coords="488,5,665,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="409,52,495,36,490,38,411,57"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a374a80c12987b6754b05fe2ada3080bc" title=" " alt="" coords="469,57,684,85"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="409,69,456,70,451,72,411,74"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a43515c0e35db827bb2d9df0cfa32cc81" title=" " alt="" coords="742,57,930,85"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="685,69,729,71,724,72,685,74"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="988,253,1129,298"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="422,316,527,324,657,327,798,324,939,309,977,303,982,302,940,314,799,329,657,333,527,329,421,322"/>
+<area shape="rect" id="Node000008" href="$namespacebaecon_1_1bvhar.html#af7bc4252ab994b7a89c6924961f852cc" title=" " alt="" coords="490,279,663,306"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="421,301,473,300,478,299,422,306"/>
+<area shape="poly" id="edge8_Node000008_Node000007" title=" " alt="" coords="663,298,794,304,867,303,939,298,970,296,975,295,940,303,867,308,794,309,663,303"/>
+<area shape="rect" id="Node000009" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="732,261,940,289"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="663,284,719,283,714,283,664,289"/>
+<area shape="poly" id="edge10_Node000009_Node000007" title=" " alt="" coords="940,273,975,275,970,275,940,278"/>
+<area shape="poly" id="edge12_Node000010_Node000007" title=" " alt="" coords="385,163,491,142,558,132,632,126,709,124,788,130,866,143,941,166,968,180,993,199,1034,242,1028,240,989,203,965,185,939,171,865,148,787,135,709,130,632,131,559,138,492,147,387,169"/>
+<area shape="rect" id="Node000011" href="$namespacebaecon_1_1bvhar.html#aebaafb66c81b30da5c6e5e168ad8f311" title=" " alt="" coords="504,176,649,220"/>
+<area shape="poly" id="edge13_Node000010_Node000011" title=" " alt="" coords="420,184,491,191,486,192,421,189"/>
+<area shape="poly" id="edge14_Node000011_Node000007" title=" " alt="" coords="649,183,713,177,786,175,864,180,940,195,985,215,1023,244,1018,243,982,220,939,200,863,185,786,180,713,182,650,189"/>
+<area shape="poly" id="edge15_Node000011_Node000009" title=" " alt="" coords="645,218,733,246,765,257,759,257,732,251,645,223"/>
+<area shape="rect" id="Node000012" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="734,209,938,237"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="650,202,722,212,716,212,650,208"/>
+<area shape="poly" id="edge18_Node000013_Node000008" title=" " alt="" coords="417,256,496,275,490,275,417,261"/>
 </map>

@@ -1,8 +1,12 @@
 <map id="baecon::bvhar::CtaExpandforecastRun::initMcmc" name="baecon::bvhar::CtaExpandforecastRun::initMcmc">
-<area shape="rect" id="Node000001" title="Initialize CTA." alt="" coords="5,47,251,87"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaOutforecastRun.html#ae3a58e82446450e58a7a26fd6a13dbe0" title="Define VAR or VHAR design matrix." alt="" coords="299,5,519,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,46,285,41,285,46,251,51"/>
-<area shape="rect" id="Node000003" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="340,94,477,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="251,82,327,92,326,98,250,87"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="364,96,354,86,359,76,377,69,409,67,449,72,460,77,464,83,459,85,456,81,448,77,409,73,378,75,362,80,359,85,367,92"/>
+<area shape="rect" id="Node000001" title="Initialize CTA." alt="" coords="5,48,250,93"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaOutforecastRun.html#ae3a58e82446450e58a7a26fd6a13dbe0" title=" " alt="" coords="300,5,520,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="250,53,288,51,282,52,251,58"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a42057ee6e3ab02cca50545f68301559b" title="Function to initialize McmcReg or McmcSv." alt="" coords="298,92,522,119"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="250,83,285,90,280,90,250,89"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#ae227241db41c3611c85e6f07826f5834" title="Function to initialize ShrinkageUpdater." alt="" coords="570,52,747,97"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="522,89,552,88,557,87,523,94"/>
+<area shape="rect" id="Node000005" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="795,92,932,119"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="522,106,570,107,747,107,777,109,782,109,747,112,570,112,522,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="748,85,783,93,778,93,747,91"/>
 </map>

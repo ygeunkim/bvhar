@@ -1,7 +1,10 @@
 <map id="baecon::bvhar::OlsGaussianGenerator::appendError" name="baecon::bvhar::OlsGaussianGenerator::appendError">
-<area shape="rect" id="Node000001" title="Add error term to point forecast." alt="" coords="5,37,208,77"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="256,5,403,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="208,40,242,35,242,40,209,45"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a031baf5a82e342e09d41b24ddb320634" title=" " alt="" coords="256,69,403,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,69,242,74,242,79,208,75"/>
+<area shape="rect" id="Node000001" title="Add error term to point forecast." alt="" coords="5,40,208,85"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="256,5,401,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="207,44,243,41,238,42,208,49"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a031baf5a82e342e09d41b24ddb320634" title=" " alt="" coords="256,75,401,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="208,75,243,83,238,83,208,81"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="449,48,652,76"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="402,36,445,45,440,46,402,42"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="401,83,440,79,445,79,402,88"/>
 </map>

@@ -1,12 +1,23 @@
 <map id="baecon::bvhar::MhMinnesota::updateHyper" name="baecon::bvhar::MhMinnesota::updateHyper">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,87,216,127"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a4ca9e10ea5a85ef402ce7174349b9e64" title=" " alt="" coords="264,5,447,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="171,84,281,47,282,52,173,89"/>
-<area shape="rect" id="Node000004" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="287,94,424,119"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="216,104,273,104,273,109,216,109"/>
-<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="282,144,429,184"/>
-<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="197,124,269,141,268,146,196,129"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8b281fc02555cbd704448b963bee03a5" title=" " alt="" coords="495,5,673,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,23,481,23,481,28,447,28"/>
-<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="318,96,310,86,315,76,330,70,355,67,387,71,399,81,396,85,385,76,355,73,331,75,318,80,316,85,322,92"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,204,215,249"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a4ca9e10ea5a85ef402ce7174349b9e64" title=" " alt="" coords="263,117,444,162"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="174,201,277,166,272,169,176,206"/>
+<area shape="rect" id="Node000009" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="281,204,426,249"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="215,224,268,226,263,227,215,229"/>
+<area shape="rect" id="Node000011" href="$namespacebaecon_1_1bvhar.html#a4fee6fd79edfdab7a77a6c0a4cf1ec65" title=" " alt="" coords="263,272,445,300"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="204,247,282,268,277,269,203,252"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8b281fc02555cbd704448b963bee03a5" title=" " alt="" coords="518,5,697,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="390,114,437,87,492,60,512,55,507,57,494,65,440,91,392,119"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#af14aeecad3d1d4138c3b2ec3ef0b13ce" title=" " alt="" coords="503,74,712,102"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="444,118,524,104,519,106,446,124"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#abd40b00e6af93486512226e227edca4a" title=" " alt="" coords="493,126,722,154"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="445,137,480,139,475,140,446,142"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#a4c2cfea77622fb2fea4b3e7c7262bb05" title=" " alt="" coords="507,178,708,206"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="445,156,524,174,519,174,445,161"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#aa17a078452dab1a9f54b54e077e20447" title=" " alt="" coords="772,126,957,154"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="722,137,759,139,754,140,723,142"/>
+<area shape="rect" id="Node000008" href="$namespacebaecon_1_1bvhar.html#a43515c0e35db827bb2d9df0cfa32cc81" title=" " alt="" coords="770,178,959,206"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="709,189,757,191,752,192,709,194"/>
+<area shape="rect" id="Node000010" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="506,230,709,258"/>
+<area shape="poly" id="edge9_Node000009_Node000010" title=" " alt="" coords="427,229,493,235,488,236,427,234"/>
 </map>

@@ -1,6 +1,13 @@
 <map id="baecon::bvhar::McmcReg::McmcReg" name="baecon::bvhar::McmcReg::McmcReg">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,192,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="240,29,377,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,39,226,39,226,45,192,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="275,31,267,21,271,11,285,5,309,3,338,6,349,15,346,20,336,11,309,8,287,10,275,15,272,20,279,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,191,72"/>
+<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="283,5,419,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,36,269,28,264,30,192,41"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1McmcTriangular.html#a0e5e0a4dd79b9bdb8f56ad4397cdfb30" title=" " alt="" coords="239,57,463,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="191,58,226,64,220,65,191,63"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="529,22,682,67"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="463,61,517,57,511,57,464,66"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html#a52036465b06e3aa2b1ab7c079c6c4939" title=" " alt="" coords="511,92,700,136"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="464,92,498,99,493,99,463,97"/>
+<area shape="rect" id="Node000006" href="$classbaecon_1_1bvhar_1_1RngState.html#a22ded66db9b0de48f202feaede69cc7f" title=" " alt="" coords="748,92,929,136"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="701,111,735,114,730,114,701,116"/>
 </map>

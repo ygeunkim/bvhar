@@ -1,4 +1,4 @@
 var draw_8h =
 [
-    [ "thin_record", "draw_8h.html#ad137bcdf4655b746f69c7b509a771708", null ]
+    [ "baecon::bvhar::thin_record", "namespacebaecon_1_1bvhar.html#ad137bcdf4655b746f69c7b509a771708", null ]
 ];

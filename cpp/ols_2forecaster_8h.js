@@ -11,6 +11,6 @@ var ols_2forecaster_8h =
     [ "baecon::bvhar::OlsOutforecastRun", "classbaecon_1_1bvhar_1_1OlsOutforecastRun.html", "classbaecon_1_1bvhar_1_1OlsOutforecastRun" ],
     [ "baecon::bvhar::OlsRollforecastRun", "classbaecon_1_1bvhar_1_1OlsRollforecastRun.html", "classbaecon_1_1bvhar_1_1OlsRollforecastRun" ],
     [ "baecon::bvhar::OlsExpandforecastRun", "classbaecon_1_1bvhar_1_1OlsExpandforecastRun.html", "classbaecon_1_1bvhar_1_1OlsExpandforecastRun" ],
-    [ "baecon::bvhar::VarOutforecastRun< BaseOutForecast >", "classbaecon_1_1bvhar_1_1VarOutforecastRun.html", "classbaecon_1_1bvhar_1_1VarOutforecastRun" ],
-    [ "baecon::bvhar::VharOutforecastRun< BaseOutForecast >", "classbaecon_1_1bvhar_1_1VharOutforecastRun.html", "classbaecon_1_1bvhar_1_1VharOutforecastRun" ]
+    [ "baecon::bvhar::VarOutforecastRun&lt; BaseOutForecast &gt;", "classbaecon_1_1bvhar_1_1VarOutforecastRun.html", "classbaecon_1_1bvhar_1_1VarOutforecastRun" ],
+    [ "baecon::bvhar::VharOutforecastRun&lt; BaseOutForecast &gt;", "classbaecon_1_1bvhar_1_1VharOutforecastRun.html", "classbaecon_1_1bvhar_1_1VharOutforecastRun" ]
 ];

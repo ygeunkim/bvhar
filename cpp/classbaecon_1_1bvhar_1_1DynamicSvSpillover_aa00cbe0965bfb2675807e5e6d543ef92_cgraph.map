@@ -1,5 +1,12 @@
 <map id="baecon::bvhar::DynamicSvSpillover::returnSpillover" name="baecon::bvhar::DynamicSvSpillover::returnSpillover">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,201,45"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1DynamicSvSpillover.html#a7cd342de31f2c6a87efa22ec1f517866" title=" " alt="" coords="249,5,445,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,23,236,23,236,28,201,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,201,81"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1DynamicSvSpillover.html#a7cd342de31f2c6a87efa22ec1f517866" title=" " alt="" coords="249,36,444,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,56,236,58,231,59,201,61"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ad37ef086af07cc41c6c08d358d3c75f2" title=" " alt="" coords="492,36,669,81"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="445,56,479,58,474,58,445,61"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a9ef5f90631596dddb979d92adc290fef" title="Initialize MCMC record used in forecast classes." alt="" coords="717,5,895,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="669,44,699,42,704,42,670,49"/>
+<area shape="rect" id="Node000005" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="943,44,1079,72"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="670,59,717,60,895,60,924,62,930,61,895,65,717,65,670,64"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="895,38,930,46,925,46,895,44"/>
 </map>

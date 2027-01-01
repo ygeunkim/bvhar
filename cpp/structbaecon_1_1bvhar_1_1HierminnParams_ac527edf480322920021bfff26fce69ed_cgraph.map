@@ -1,0 +1,13 @@
+<map id="baecon::bvhar::HierminnParams::HierminnParams" name="baecon::bvhar::HierminnParams::HierminnParams">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,109,235,154"/>
+<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1MinnParams.html#a12b0a4787b980b85d7fc397ed2075dc7" title=" " alt="" coords="283,109,484,154"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,129,269,131,264,132,236,134"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#acc8385ec9ad245a99d51de958ca73a63" title=" " alt="" coords="550,5,703,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,106,531,60,545,57,550,55,533,65,432,111"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a8f02d8e2f634bdf634c40bdf7f9a02b4" title=" " alt="" coords="550,75,703,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="484,115,537,109,532,111,485,120"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a9c2daba5cccaf2c584659691617db8b8" title=" " alt="" coords="534,144,719,189"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="485,143,521,151,516,151,485,149"/>
+<area shape="rect" id="Node000006" href="$structbaecon_1_1bvhar_1_1ShrinkageParams.html#a00d382098a13c70fe27859289bd02406" title=" " alt="" coords="532,213,721,258"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="431,152,533,199,550,208,545,207,531,203,430,157"/>
+</map>

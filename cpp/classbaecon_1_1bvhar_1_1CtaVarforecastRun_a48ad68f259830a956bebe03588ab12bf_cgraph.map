@@ -1,6 +1,13 @@
 <map id="baecon::bvhar::CtaVarforecastRun::initForecaster" name="baecon::bvhar::CtaVarforecastRun::initForecaster">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,224,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="272,29,409,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="224,39,258,39,258,45,224,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="304,31,296,21,300,11,316,5,341,3,372,7,384,16,381,20,370,11,341,8,317,10,304,15,301,20,308,27"/>
+<area shape="rect" id="Node000001" title="Initialize forecaster." alt="" coords="5,65,223,110"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aca29d3e04bc2dccf8dca2a43f1601b2d" title="Initialize the vector of forecast class smart pointer." alt="" coords="271,65,448,110"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="223,85,258,87,252,88,224,90"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a1588d1c962c3d73ddf22bc50a0608d1a" title=" " alt="" coords="496,5,673,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="445,62,481,55,486,54,446,67"/>
+<area shape="rect" id="Node000004" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="721,74,858,102"/>
+<area shape="poly" id="edge6_Node000002_Node000004" title=" " alt="" coords="448,85,708,87,703,88,448,90"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a9ef5f90631596dddb979d92adc290fef" title="Initialize MCMC record used in forecast classes." alt="" coords="496,125,673,170"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="446,108,486,121,481,121,445,113"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="663,48,728,69,722,69,663,53"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="662,122,722,107,728,106,664,127"/>
 </map>

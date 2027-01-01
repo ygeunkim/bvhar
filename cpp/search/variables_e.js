@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['point_5fforecast_0',['point_forecast',['../classbaecon_1_1bvhar_1_1MultistepForecaster.html#aca2f374e28237677748d02d958d0cff0',1,'baecon::bvhar::MultistepForecaster::point_forecast'],['../classbaecon_1_1bvhar_1_1MinnForecaster.html#a9ea9659772b9de860269003ca15d9e60',1,'baecon::bvhar::MinnForecaster::point_forecast']]],
+  ['point_5fforecast_0',['point_forecast',['../classbaecon_1_1bvhar_1_1MinnForecaster.html#a9ea9659772b9de860269003ca15d9e60',1,'baecon::bvhar::MinnForecaster::point_forecast'],['../classbaecon_1_1bvhar_1_1MultistepForecaster.html#aca2f374e28237677748d02d958d0cff0',1,'baecon::bvhar::MultistepForecaster::point_forecast']]],
   ['posterior_5fiw_5fscale_1',['posterior_iw_scale',['../classbaecon_1_1bvhar_1_1MinnForecaster.html#a7f2aa607eb09076973bb99dcbfdde8b1',1,'baecon::bvhar::MinnForecaster']]],
   ['posterior_5fiw_5fshape_2',['posterior_iw_shape',['../classbaecon_1_1bvhar_1_1MinnForecaster.html#a2b076e11d49ea510ec9a29c83e9d9d8a',1,'baecon::bvhar::MinnForecaster']]],
   ['posterior_5fmean_3',['posterior_mean',['../classbaecon_1_1bvhar_1_1MinnForecaster.html#a0a8f59c2ee6f24d000bdeb091c9dd5ac',1,'baecon::bvhar::MinnForecaster']]],

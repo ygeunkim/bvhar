@@ -1,5 +1,9 @@
 <map id="baecon::bvhar::McmcReg::updateState" name="baecon::bvhar::McmcReg::updateState">
-<area shape="rect" id="Node000001" title="Draw state vector." alt="" coords="5,5,192,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#adcf3a1e5bfeb8934a9ba6e396b7addd5" title=" " alt="" coords="240,5,383,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="192,23,226,23,226,28,192,28"/>
+<area shape="rect" id="Node000001" title="Draw state vector." alt="" coords="5,5,191,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#adcf3a1e5bfeb8934a9ba6e396b7addd5" title=" " alt="" coords="239,5,381,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,25,226,27,220,28,191,30"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="429,14,636,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="381,25,416,28,410,28,382,30"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="684,5,826,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="637,25,672,28,666,28,637,30"/>
 </map>

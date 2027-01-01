@@ -1,0 +1,11 @@
+<map id="baecon::bvhar::VarForecaster::VarForecaster" name="baecon::bvhar::VarForecaster::VarForecaster">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,44,216,89"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1OlsForecaster.html#a642c31fdf993182e5c74f93c37c8f223" title=" " alt="" coords="264,44,474,89"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="216,64,250,66,245,67,217,69"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1OlsForecaster.html#ac8d3cd778764fffca21fded7a06ade34" title="Initialize lagged predictors &#39;point_forecast&#39;, &#39;last_pvec&#39; and &#39;tmp_vec&#39;." alt="" coords="556,5,767,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="474,50,543,43,538,44,475,55"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1MultistepForecaster.html#a108c57a015741c9c9efa4675516d4d78" title=" " alt="" coords="522,74,801,136"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="475,78,509,84,504,84,474,83"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#ad28d9a32c761f73680ee1a06619faa6b" title=" " alt="" coords="849,5,1031,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="767,25,837,27,831,28,767,30"/>
+</map>

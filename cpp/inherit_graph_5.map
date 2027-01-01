@@ -1,11 +1,11 @@
 <map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
-<area shape="rect" id="Node000000" href="$classbaecon_1_1bvhar_1_1ExogenForecaster.html" title=" " alt="" coords="5,30,243,85"/>
-<area shape="rect" id="Node000001" href="$classbaecon_1_1bvhar_1_1CtaExogenForecaster.html" title=" " alt="" coords="291,5,481,45"/>
-<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="256,39,290,34,291,40,257,44"/>
-<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1OlsExogenForecaster.html" title=" " alt="" coords="291,69,481,109"/>
-<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="257,71,291,75,290,80,256,76"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaFactorForecaster.html" title=" " alt="" coords="529,5,712,45"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="495,23,529,23,529,28,495,28"/>
-<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1CtaFactorNormalForecaster.html" title=" " alt="" coords="760,5,943,45"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="725,23,760,23,760,28,725,28"/>
+<area shape="rect" id="Node000000" href="$classbaecon_1_1bvhar_1_1ExogenForecaster.html" title=" " alt="" coords="5,32,242,93"/>
+<area shape="rect" id="Node000001" href="$classbaecon_1_1bvhar_1_1CtaExogenForecaster.html" title=" " alt="" coords="290,5,480,50"/>
+<area shape="poly" id="edge1_Node000000_Node000001" title=" " alt="" coords="257,42,292,40,287,41,258,47"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1OlsExogenForecaster.html" title=" " alt="" coords="290,75,480,119"/>
+<area shape="poly" id="edge4_Node000000_Node000004" title=" " alt="" coords="257,77,292,84,287,84,257,83"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1CtaFactorForecaster.html" title=" " alt="" coords="528,5,710,50"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="495,25,530,27,525,28,496,30"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1CtaFactorNormalForecaster.html" title=" " alt="" coords="758,5,941,50"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="725,25,760,27,755,28,726,30"/>
 </map>

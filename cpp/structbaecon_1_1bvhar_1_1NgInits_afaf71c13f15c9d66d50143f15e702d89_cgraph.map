@@ -1,0 +1,9 @@
+<map id="baecon::bvhar::NgInits::NgInits" name="baecon::bvhar::NgInits::NgInits">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,173,50"/>
+<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1HorseshoeInits.html#a511850d1ed00feca0e9d3aa541e670db" title=" " alt="" coords="221,5,411,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,25,208,27,202,28,173,30"/>
+<area shape="rect" id="Node000003" href="$structbaecon_1_1bvhar_1_1GlInits.html#a39400ee3d95ad4e47e83c5b974ad398d" title=" " alt="" coords="459,5,622,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="411,25,446,28,441,28,411,30"/>
+<area shape="rect" id="Node000004" href="$structbaecon_1_1bvhar_1_1ShrinkageInits.html#a08e94a3b6875b1206735f0ebac5317d3" title=" " alt="" coords="670,5,856,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="623,25,657,28,652,28,623,30"/>
+</map>

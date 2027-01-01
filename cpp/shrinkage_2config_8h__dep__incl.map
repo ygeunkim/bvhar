@@ -1,21 +1,21 @@
 <map id="config.h" name="config.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="254,5,327,31"/>
-<area shape="rect" id="Node000002" href="$shrinkage_8h.html" title=" " alt="" coords="242,79,339,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="293,44,293,79,288,79,288,44"/>
-<area shape="rect" id="Node000003" href="$triangular_8h.html" title="Header including MCMC algorithm." alt="" coords="243,152,339,177"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="293,118,293,152,288,152,288,118"/>
-<area shape="rect" id="Node000004" href="$bayes_2triangular_2forecaster_8h.html" title=" " alt="" coords="144,225,243,251"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="265,188,211,227,208,223,262,183"/>
-<area shape="rect" id="Node000007" href="$bayes_2triangular_2irf_8h.html" title=" " alt="" coords="267,225,314,251"/>
-<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="293,191,293,225,288,225,288,191"/>
-<area shape="rect" id="Node000008" href="$bayes_2triangular_2spillover_8h.html" title=" " alt="" coords="338,225,427,251"/>
-<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="318,183,369,223,366,227,314,188"/>
-<area shape="rect" id="Node000005" href="$regforecaster_8h.html" title=" " alt="" coords="5,299,125,324"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="162,260,88,301,85,296,159,255"/>
-<area shape="rect" id="Node000006" href="$svforecaster_8h.html" title=" " alt="" coords="149,299,264,324"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="201,264,207,298,202,299,195,265"/>
-<area shape="rect" id="Node000009" href="$regspillover_8h.html" title=" " alt="" coords="314,299,425,324"/>
-<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="381,265,374,299,369,298,375,264"/>
-<area shape="rect" id="Node000010" href="$svspillover_8h.html" title=" " alt="" coords="449,299,553,324"/>
-<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="415,255,483,296,481,301,412,260"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="252,5,324,33"/>
+<area shape="rect" id="Node000002" href="$shrinkage_8h.html" title=" " alt="" coords="240,81,336,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="289,46,290,82,285,80,287,51"/>
+<area shape="rect" id="Node000003" href="$triangular_8h.html" title="Header including MCMC algorithm." alt="" coords="240,157,335,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="289,122,290,157,285,155,286,127"/>
+<area shape="rect" id="Node000004" href="$bayes_2triangular_2forecaster_8h.html" title=" " alt="" coords="142,232,241,260"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="261,193,210,234,207,230,256,195"/>
+<area shape="rect" id="Node000007" href="$bayes_2triangular_2irf_8h.html" title=" " alt="" coords="264,232,311,260"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="289,198,290,233,285,231,286,202"/>
+<area shape="rect" id="Node000008" href="$bayes_2triangular_2spillover_8h.html" title=" " alt="" coords="336,232,424,260"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="316,192,366,232,361,232,315,197"/>
+<area shape="rect" id="Node000005" href="$regforecaster_8h.html" title=" " alt="" coords="5,308,125,336"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="159,268,89,310,86,305,153,268"/>
+<area shape="rect" id="Node000006" href="$svforecaster_8h.html" title=" " alt="" coords="148,308,262,336"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="198,273,205,309,200,306,195,277"/>
+<area shape="rect" id="Node000009" href="$regspillover_8h.html" title=" " alt="" coords="312,308,421,336"/>
+<area shape="poly" id="edge8_Node000008_Node000009" title=" " alt="" coords="377,274,371,309,367,306,373,277"/>
+<area shape="rect" id="Node000010" href="$svspillover_8h.html" title=" " alt="" coords="445,308,549,336"/>
+<area shape="poly" id="edge9_Node000008_Node000010" title=" " alt="" coords="414,266,479,308,474,307,412,271"/>
 </map>

@@ -1,6 +1,12 @@
 <map id="baecon::bvhar::CtaRun::CtaRun" name="baecon::bvhar::CtaRun::CtaRun">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,175,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="223,29,360,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="175,39,209,39,209,45,175,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="258,31,251,21,255,11,269,5,291,3,319,6,330,16,327,20,317,11,291,8,270,10,259,15,257,20,263,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,65,174,110"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a42057ee6e3ab02cca50545f68301559b" title="Function to initialize McmcReg or McmcSv." alt="" coords="222,43,446,71"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,75,209,72,204,74,175,80"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcRun.html#a11a9fa63cb21b2677eeb3e88f9ab464f" title=" " alt="" coords="241,95,426,139"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="174,95,228,104,223,104,174,100"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ae227241db41c3611c85e6f07826f5834" title="Function to initialize ShrinkageUpdater." alt="" coords="494,5,671,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="446,41,481,39,476,40,447,46"/>
+<area shape="rect" id="Node000004" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="719,44,856,72"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="447,59,494,60,671,60,706,61,701,62,671,65,494,65,447,64"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="672,38,707,46,702,46,671,44"/>
 </map>

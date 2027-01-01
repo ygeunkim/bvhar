@@ -1,8 +1,11 @@
 <map id="baecon::bvhar::ng_local_sparsity" name="baecon::bvhar::ng_local_sparsity">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,181,62"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#af7bc4252ab994b7a89c6924961f852cc" title=" " alt="" coords="229,29,403,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,39,215,39,215,45,182,45"/>
-<area shape="rect" id="Node000003" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="451,29,588,55"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="403,39,437,39,437,45,403,45"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="486,31,479,21,483,11,496,5,519,3,548,6,559,16,555,20,545,11,519,8,498,10,486,15,484,20,490,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,181,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="704,31,846,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,22,397,20,527,23,657,32,691,38,686,38,656,37,527,28,397,25,181,27"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#af7bc4252ab994b7a89c6924961f852cc" title=" " alt="" coords="229,39,401,67"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,35,216,41,211,42,181,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="401,50,691,52,686,54,401,56"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="449,90,656,118"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="383,65,472,86,467,86,383,70"/>
+<area shape="poly" id="edge5_Node000004_Node000002" title=" " alt="" coords="616,87,686,73,692,72,617,92"/>
 </map>

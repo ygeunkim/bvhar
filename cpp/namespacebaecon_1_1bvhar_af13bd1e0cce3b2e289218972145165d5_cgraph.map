@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::gdp_rate_griddy" name="baecon::bvhar::gdp_rate_griddy">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,152,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a853b197d0556235bb712d4304fa66d07" title=" " alt="" coords="200,5,347,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,23,186,23,186,28,152,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,151,72"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aa2fc64d45215414c452602b743f29a81" title=" " alt="" coords="199,5,376,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,37,185,34,180,35,152,42"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a853b197d0556235bb712d4304fa66d07" title=" " alt="" coords="215,57,360,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="151,57,202,66,196,67,151,63"/>
 </map>

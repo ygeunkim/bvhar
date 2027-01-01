@@ -1,0 +1,7 @@
+<map id="baecon::bvhar::BayesForecaster::BayesForecaster" name="baecon::bvhar::BayesForecaster::BayesForecaster">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,52,235,97"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1MultistepForecaster.html#a108c57a015741c9c9efa4675516d4d78" title=" " alt="" coords="283,5,562,67"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,58,270,55,264,57,236,63"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1RngState.html#a22ded66db9b0de48f202feaede69cc7f" title=" " alt="" coords="332,91,512,136"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="235,87,319,100,314,100,235,92"/>
+</map>

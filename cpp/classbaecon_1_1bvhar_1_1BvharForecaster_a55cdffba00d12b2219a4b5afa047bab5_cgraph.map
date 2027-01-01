@@ -1,0 +1,7 @@
+<map id="baecon::bvhar::BvharForecaster::BvharForecaster" name="baecon::bvhar::BvharForecaster::BvharForecaster">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,233,50"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1MinnForecaster.html#af54c86945f2f5802db084a7aae22e365" title=" " alt="" coords="281,5,502,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="233,25,268,28,263,28,233,30"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1RngState.html#a22ded66db9b0de48f202feaede69cc7f" title=" " alt="" coords="550,5,730,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="502,25,537,28,532,28,502,30"/>
+</map>

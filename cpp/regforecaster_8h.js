@@ -1,7 +1,7 @@
 var regforecaster_8h =
 [
-    [ "RegVarForecaster", "regforecaster_8h.html#a449a4e2261ac12f4168566e5f4063d0a", null ],
-    [ "RegVharForecaster", "regforecaster_8h.html#a56c9ae70d1cac7b61b50f1812857a4b3", null ],
-    [ "RegVarSelectForecaster", "regforecaster_8h.html#a5c3ffbced620e1f869778ace8c1c8304", null ],
-    [ "RegVharSelectForecaster", "regforecaster_8h.html#a7b95ac0f9cb30775d108e246fd98a7d1", null ]
+    [ "baecon::bvhar::RegVarForecaster", "namespacebaecon_1_1bvhar.html#ab4f9e279a7ac03b4e950697789092f06", null ],
+    [ "baecon::bvhar::RegVharForecaster", "namespacebaecon_1_1bvhar.html#ac29fa8624c5d93826e71a62b2cc4588f", null ],
+    [ "baecon::bvhar::RegVarSelectForecaster", "namespacebaecon_1_1bvhar.html#a9acfa8112e7e543262513674d0d5ab74", null ],
+    [ "baecon::bvhar::RegVharSelectForecaster", "namespacebaecon_1_1bvhar.html#a3e2f64dfe8392b574b33e3d94078763b", null ]
 ];

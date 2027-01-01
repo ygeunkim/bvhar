@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::minnesota_nu_griddy" name="baecon::bvhar::minnesota_nu_griddy">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,196,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a1a20dbdb75296732edb89ef6ad712c95" title=" " alt="" coords="244,5,435,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,23,230,23,230,28,196,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,196,72"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aa2fc64d45215414c452602b743f29a81" title=" " alt="" coords="250,5,428,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,35,238,32,232,33,197,40"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a1a20dbdb75296732edb89ef6ad712c95" title=" " alt="" coords="244,57,434,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="196,59,231,65,226,66,196,64"/>
 </map>

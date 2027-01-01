@@ -1,7 +1,7 @@
 var commoncpp_8h =
 [
-    [ "bvhar_has_eval< T, typename >", "structbvhar__has__eval.html", null ],
-    [ "bvhar_has_eval< T, std::void_t< decltype(std::declval< T >().eval())> >", "structbvhar__has__eval_3_01T_00_01std_1_1void__t_3_01decltype_07std_1_1declval_3_01T_01_4_07_08_8eval_07_08_08_4_01_4.html", null ],
+    [ "bvhar_has_eval&lt; T, typename &gt;", "structbvhar__has__eval.html", null ],
+    [ "bvhar_has_eval&lt; T, std::void_t&lt; decltype(std::declval&lt; T &gt;().eval())&gt; &gt;", "structbvhar__has__eval_3_01T_00_01std_1_1void__t_3_01decltype_07std_1_1declval_3_01T_01_4_07_08_8eval_07_08_08_4_01_4.html", null ],
     [ "BvharNamed", "structBvharNamed.html", "structBvharNamed" ],
     [ "BvharList", "commoncpp_8h.html#a27ccf3148de56cc60fe2da5c280e0510", null ],
     [ "create_bvhar_list", "commoncpp_8h.html#ac842ea2dba6bb003c7e424a64b8b9cd7", null ],

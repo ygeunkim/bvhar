@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::BvarForecaster::updateDensity" name="baecon::bvhar::BvarForecaster::updateDensity">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,225,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aebce33ac530c9797ba69e64e2df98f38" title=" " alt="" coords="273,13,448,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="226,23,260,23,260,28,226,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,225,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aebce33ac530c9797ba69e64e2df98f38" title=" " alt="" coords="273,14,446,42"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,25,260,28,254,28,225,30"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="494,14,697,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="446,25,481,28,476,28,446,30"/>
 </map>

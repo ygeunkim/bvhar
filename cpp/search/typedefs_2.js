@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['forecasttype_0',['ForecastType',['../classbaecon_1_1bvhar_1_1McmcOutForecastRun.html#a9263cdd8077bcac3c99df29c3ca676b7',1,'baecon::bvhar::McmcOutForecastRun']]]
+  ['distribution_5ftype_0',['distribution_type',['../classboost_1_1random_1_1inverse__gaussian__distribution_1_1param__type.html#a2bdb0dc4d66e75fadd707fb01dc0cc3a',1,'boost::random::inverse_gaussian_distribution::param_type::distribution_type'],['../classboost_1_1random_1_1generalized__inverse__gaussian__distribution_1_1param__type.html#ab81970cd0fc3dce7d9fce7b9efc80195',1,'boost::random::generalized_inverse_gaussian_distribution::param_type::distribution_type'],['../classboost_1_1inverse__gaussian__distribution_1_1param__type.html#a2bdb0dc4d66e75fadd707fb01dc0cc3a',1,'boost::inverse_gaussian_distribution::param_type::distribution_type'],['../classboost_1_1generalized__inverse__gaussian__distribution_1_1param__type.html#ab81970cd0fc3dce7d9fce7b9efc80195',1,'boost::generalized_inverse_gaussian_distribution::param_type::distribution_type']]]
 ];

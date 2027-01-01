@@ -1,11 +1,17 @@
 <map id="baecon::bvhar::OlsStudentGenerator::appendError" name="baecon::bvhar::OlsStudentGenerator::appendError">
-<area shape="rect" id="Node000001" title="Add error term to point forecast." alt="" coords="5,37,199,77"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a9134fb4cff9daaecfac6b649593a233c" title=" " alt="" coords="247,5,393,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,40,233,35,233,41,199,46"/>
-<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a7d7fef395053d7e0a5dc90c257c3e4c1" title=" " alt="" coords="247,69,393,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="199,69,233,74,233,79,199,74"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="441,5,588,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="393,23,427,23,427,28,393,28"/>
-<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a031baf5a82e342e09d41b24ddb320634" title=" " alt="" coords="441,69,588,109"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="393,87,427,87,427,92,393,92"/>
+<area shape="rect" id="Node000001" title="Add error term to point forecast." alt="" coords="5,65,198,110"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a9134fb4cff9daaecfac6b649593a233c" title=" " alt="" coords="246,31,391,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="197,70,233,66,228,68,199,75"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#a7d7fef395053d7e0a5dc90c257c3e4c1" title=" " alt="" coords="246,100,391,145"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="198,100,233,108,228,109,198,106"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8ac729bff41552071479c3522ba1a196" title=" " alt="" coords="439,74,630,102"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="391,62,432,71,427,71,391,67"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a624afb813c4c6db9077a5f9ba4b47426" title=" " alt="" coords="462,5,607,50"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="391,42,449,37,444,39,392,47"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="678,74,882,102"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="608,43,708,70,703,70,607,48"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="391,108,427,105,432,104,392,113"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#a031baf5a82e342e09d41b24ddb320634" title=" " alt="" coords="462,125,607,170"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="391,128,449,137,444,137,391,134"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="607,127,703,106,708,105,608,133"/>
 </map>

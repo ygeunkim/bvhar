@@ -1,11 +1,11 @@
 <map id="baecon::bvhar::McmcReg" name="baecon::bvhar::McmcReg">
-<area shape="rect" id="Node000001" title="MCMC for homoskedastic LDLT parameterization." alt="" coords="122,243,309,268"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1McmcTriangular.html" title="Corrected Triangular Algorithm (CTA)" alt="" coords="103,168,328,193"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="218,208,218,242,213,242,213,208"/>
-<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html" title="Base class for MCMC algorithm." alt="" coords="5,80,196,105"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="129,111,201,166,198,170,125,116"/>
-<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1RngState.html" title="RNG state." alt="" coords="10,5,191,31"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="103,45,103,80,98,80,98,45"/>
-<area shape="rect" id="Node000005" href="$structbaecon_1_1bvhar_1_1SparseRecords.html" title="Signal adaptive variable selector records." alt="" coords="221,80,439,105"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="305,116,233,170,229,166,302,111"/>
+<area shape="rect" id="Node000001" title="MCMC for homoskedastic LDLT parameterization." alt="" coords="121,260,306,288"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1McmcTriangular.html" title="Corrected Triangular Algorithm (CTA)." alt="" coords="101,183,326,211"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="215,224,216,261,211,258,211,228"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html" title="Base class for MCMC algorithm." alt="" coords="5,82,195,110"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,118,201,182,196,183,125,123"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1RngState.html" title="RNG state." alt="" coords="10,5,190,33"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="101,46,103,82,97,82,99,51"/>
+<area shape="rect" id="Node000005" href="$structbaecon_1_1bvhar_1_1SparseRecords.html" title="Signal adaptive variable selector records." alt="" coords="219,82,437,110"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="304,119,230,185,227,180,299,121"/>
 </map>

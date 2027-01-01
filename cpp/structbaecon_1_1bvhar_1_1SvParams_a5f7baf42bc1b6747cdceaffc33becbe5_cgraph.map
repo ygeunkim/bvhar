@@ -1,0 +1,9 @@
+<map id="baecon::bvhar::SvParams::SvParams" name="baecon::bvhar::SvParams::SvParams">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,40,191,85"/>
+<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1RegParams.html#ac9422fd488d46723e52df324908a0ce8" title=" " alt="" coords="239,40,433,85"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,60,226,62,221,63,192,65"/>
+<area shape="rect" id="Node000003" href="$structbaecon_1_1bvhar_1_1McmcParams.html#a1989a4fbcb2e5215f01ef033bd367685" title=" " alt="" coords="481,5,689,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="433,46,468,44,463,45,434,51"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#af2552d83a6dd4952ebf4bcd1fd315d74" title=" " alt="" coords="514,75,656,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="434,73,502,85,496,85,433,79"/>
+</map>

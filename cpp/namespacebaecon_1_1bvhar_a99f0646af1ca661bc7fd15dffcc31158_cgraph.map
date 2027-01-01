@@ -1,5 +1,8 @@
 <map id="baecon::bvhar::ng_global_sparsity" name="baecon::bvhar::ng_global_sparsity">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,191,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ac9248c352d5f64ac9b9595197784a9e6" title=" " alt="" coords="239,5,381,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="191,23,225,23,225,28,191,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,190,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="493,5,634,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="190,25,478,25,477,30,190,30"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="238,39,445,67"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="190,35,225,40,220,41,190,40"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="445,38,475,38,480,37,446,44"/>
 </map>

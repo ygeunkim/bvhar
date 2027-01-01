@@ -1,10 +1,19 @@
 <map id="baecon::bvhar::CtaForecastRun::CtaForecastRun" name="baecon::bvhar::CtaForecastRun::CtaForecastRun">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,43,204,83"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ae3af6fee9acda988da9d934f64c8be55" title=" " alt="" coords="252,13,443,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="204,45,251,37,251,43,205,50"/>
-<area shape="rect" id="Node000004" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="279,86,416,111"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="205,75,266,84,265,89,204,80"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a1cc8b90f5ee5a3b9b02f0ead14875a09" title=" " alt="" coords="491,5,645,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="443,23,477,23,477,28,443,28"/>
-<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="312,88,304,78,308,68,323,62,347,59,378,63,390,72,387,76,376,68,347,65,324,67,312,72,309,77,316,84"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,117,204,162"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ae3af6fee9acda988da9d934f64c8be55" title=" " alt="" coords="272,31,461,59"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,114,313,63,310,67,170,119"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#aca29d3e04bc2dccf8dca2a43f1601b2d" title="Initialize the vector of forecast class smart pointer." alt="" coords="278,117,455,162"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,137,265,139,260,141,205,142"/>
+<area shape="rect" id="Node000008" href="$classbaecon_1_1bvhar_1_1McmcForecastRun.html#a9fcbb1258a9f130e705ca58b800d64df" title=" " alt="" coords="252,186,481,248"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="183,160,248,181,242,182,183,165"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a1cc8b90f5ee5a3b9b02f0ead14875a09" title=" " alt="" coords="541,5,694,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="461,36,528,33,523,35,462,41"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a1588d1c962c3d73ddf22bc50a0608d1a" title=" " alt="" coords="529,75,706,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="455,122,517,114,511,115,456,127"/>
+<area shape="rect" id="Node000006" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="754,143,891,171"/>
+<area shape="poly" id="edge8_Node000004_Node000006" title=" " alt="" coords="456,140,741,153,736,155,456,146"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#a9ef5f90631596dddb979d92adc290fef" title="Initialize MCMC record used in forecast classes." alt="" coords="529,195,706,239"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="443,160,482,172,532,190,527,189,480,177,442,165"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="696,117,761,138,755,138,696,123"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="695,192,755,176,761,175,697,197"/>
 </map>

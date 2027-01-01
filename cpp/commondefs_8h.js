@@ -32,5 +32,5 @@ var commondefs_8h =
     [ "Rf_lgammafn", "commondefs_8h.html#a330f36e7dab4d2671359ce7f8e4f6b8a", null ],
     [ "Rf_dgamma", "commondefs_8h.html#a80355d2cc0a255b1c7e7183a2076e500", null ],
     [ "BVHAR_IF_CONSTEXPR", "commondefs_8h.html#a6e11279b1fbe99dd8fbd6dfc6a3222bd", null ],
-    [ "make_unique", "commondefs_8h.html#a03d5ca705e3360c607bf2586e9a9de3b", null ]
+    [ "std::make_unique", "namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b", null ]
 ];

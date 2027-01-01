@@ -1,6 +1,7 @@
 <map id="baecon::bvhar::FactorNormalAugmenter::FactorNormalAugmenter" name="baecon::bvhar::FactorNormalAugmenter::FactorNormalAugmenter">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,267,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="315,29,452,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="267,39,301,39,301,45,267,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="344,31,335,21,339,11,356,5,383,3,418,7,428,11,432,17,427,20,424,15,417,12,383,8,357,10,343,15,340,20,347,27"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,266,81"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1FactorAugmenter.html#abf7ec222f402b73bcc44a4c9781ab58e" title=" " alt="" coords="314,5,546,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="266,42,301,41,296,42,266,47"/>
+<area shape="rect" id="Node000003" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="362,74,498,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="266,69,349,79,344,80,266,74"/>
 </map>

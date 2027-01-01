@@ -1,0 +1,7 @@
+<map id="baecon::bvhar::HorseshoeInits::HorseshoeInits" name="baecon::bvhar::HorseshoeInits::HorseshoeInits">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,196,50"/>
+<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1GlInits.html#a39400ee3d95ad4e47e83c5b974ad398d" title=" " alt="" coords="244,5,407,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,25,231,27,225,28,196,30"/>
+<area shape="rect" id="Node000003" href="$structbaecon_1_1bvhar_1_1ShrinkageInits.html#a08e94a3b6875b1206735f0ebac5317d3" title=" " alt="" coords="455,5,640,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="407,25,442,28,437,28,407,30"/>
+</map>

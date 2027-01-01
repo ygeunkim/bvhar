@@ -1,9 +1,15 @@
 <map id="baecon::bvhar::HorseshoeUpdater::updateImpactPrec" name="baecon::bvhar::HorseshoeUpdater::updateImpactPrec">
-<area shape="rect" id="Node000001" title="Draw precision of contemporaneous coefficient based on each shrinkage priors." alt="" coords="5,69,205,109"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a33007008c2898151a5a21e940de369f5" title=" " alt="" coords="253,5,443,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,67,258,46,259,51,183,72"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a24455367e038368878d3d9f7abf59191" title=" " alt="" coords="253,69,443,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="206,87,240,87,240,92,206,92"/>
-<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#ae897a6c79d0d50080b6fbecc6c9a6a6a" title=" " alt="" coords="253,133,443,173"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="183,107,259,127,258,132,181,112"/>
+<area shape="rect" id="Node000001" title="Draw precision of contemporaneous coefficient based on each shrinkage priors." alt="" coords="5,75,205,119"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a33007008c2898151a5a21e940de369f5" title=" " alt="" coords="253,5,441,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="184,72,254,54,250,56,186,77"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a24455367e038368878d3d9f7abf59191" title=" " alt="" coords="253,75,441,119"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="205,94,240,96,234,98,205,100"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#ae897a6c79d0d50080b6fbecc6c9a6a6a" title=" " alt="" coords="253,144,441,189"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="186,117,255,139,249,140,185,123"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="489,83,696,111"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="429,48,529,78,523,79,429,53"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="744,75,886,119"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="697,94,732,97,726,97,697,100"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="441,94,476,97,471,97,442,100"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="428,141,523,116,529,115,429,146"/>
 </map>

@@ -1,10 +1,12 @@
 <map id="baecon::bvhar::sim_mn_iw" name="baecon::bvhar::sim_mn_iw">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,79,152,119"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="219,29,356,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,77,226,56,228,61,153,82"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a6052c79c6294228f52323e1dc6577eac" title=" " alt="" coords="214,79,361,119"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="152,97,201,97,201,102,152,102"/>
-<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#aebce33ac530c9797ba69e64e2df98f38" title=" " alt="" coords="200,144,375,169"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="153,117,228,138,226,143,151,122"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="253,31,246,21,250,11,264,5,287,3,316,6,328,15,324,20,314,11,287,8,265,10,253,15,251,20,257,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,151,81"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a6052c79c6294228f52323e1dc6577eac" title=" " alt="" coords="213,5,358,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,45,200,40,194,41,151,50"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#aebce33ac530c9797ba69e64e2df98f38" title=" " alt="" coords="199,74,372,102"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="151,66,186,73,180,73,151,71"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a8ac729bff41552071479c3522ba1a196" title=" " alt="" coords="426,14,617,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="358,25,413,27,408,28,358,30"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#a8015a1f205dab538dd0da78f7b76f614" title=" " alt="" coords="420,70,623,98"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="358,42,448,66,443,66,358,47"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="372,84,407,86,402,86,372,89"/>
 </map>

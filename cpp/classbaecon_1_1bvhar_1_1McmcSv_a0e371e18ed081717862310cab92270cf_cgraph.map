@@ -1,8 +1,13 @@
 <map id="baecon::bvhar::McmcSv::McmcSv" name="baecon::bvhar::McmcSv::McmcSv">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,183,87"/>
-<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1SparseRecords.html#a522a8fe46019a97e8db708fd40cf706e" title="Assign MCMC draw to the draw matrix." alt="" coords="231,5,449,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,49,216,43,217,49,183,54"/>
-<area shape="rect" id="Node000003" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="271,94,409,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,78,258,91,257,96,182,84"/>
-<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="300,96,292,86,296,76,313,70,340,67,375,71,385,76,388,82,384,85,381,80,373,76,340,73,314,75,300,80,297,85,304,92"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,182,72"/>
+<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="274,5,410,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,36,260,28,256,31,183,42"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1McmcTriangular.html#a0e5e0a4dd79b9bdb8f56ad4397cdfb30" title=" " alt="" coords="230,57,454,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,58,217,64,212,65,182,63"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="520,22,673,67"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="454,61,508,57,502,57,455,66"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcAlgo.html#a52036465b06e3aa2b1ab7c079c6c4939" title=" " alt="" coords="502,92,691,136"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="455,92,489,99,484,99,454,97"/>
+<area shape="rect" id="Node000006" href="$classbaecon_1_1bvhar_1_1RngState.html#a22ded66db9b0de48f202feaede69cc7f" title=" " alt="" coords="739,92,920,136"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="692,111,726,114,721,114,692,116"/>
 </map>

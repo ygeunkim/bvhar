@@ -43,7 +43,7 @@ var searchData=
   ['_5fiw_5fshape_40',['_iw_shape',['../structbaecon_1_1bvhar_1_1MinnFit.html#a54afd4cf50a16602fa7b7dae6fe0d4f4',1,'baecon::bvhar::MinnFit']]],
   ['_5flag_41',['_lag',['../structbaecon_1_1bvhar_1_1DfmParams.html#a659e8c5c6ae3d9f8c5912422a01cb3a2',1,'baecon::bvhar::DfmParams']]],
   ['_5flag_5fmax_42',['_lag_max',['../structbaecon_1_1bvhar_1_1StructuralFit.html#ab73da64bb0c75e315b3f10d69b9efb18',1,'baecon::bvhar::StructuralFit']]],
-  ['_5flambda_43',['_lambda',['../structbaecon_1_1bvhar_1_1MhMinnInits.html#a1fe8af575ec7eae7199bbf009b698053',1,'baecon::bvhar::MhMinnInits::_lambda'],['../structbaecon_1_1bvhar_1_1MinnSpec.html#a568e12c3cad1e90d5393657c59c52cb5',1,'baecon::bvhar::MinnSpec::_lambda']]],
+  ['_5flambda_43',['_lambda',['../structbaecon_1_1bvhar_1_1MinnSpec.html#a568e12c3cad1e90d5393657c59c52cb5',1,'baecon::bvhar::MinnSpec::_lambda'],['../structbaecon_1_1bvhar_1_1MhMinnInits.html#a1fe8af575ec7eae7199bbf009b698053',1,'baecon::bvhar::MhMinnInits::_lambda']]],
   ['_5flocal_44',['_local',['../structbaecon_1_1bvhar_1_1GlInits.html#a7c69c60f81d9f093fffe09b1f868ea56',1,'baecon::bvhar::GlInits::_local'],['../structbaecon_1_1bvhar_1_1GdpInits.html#ac6a36e69c519fdd19956414d96c2dc2e',1,'baecon::bvhar::GdpInits::_local']]],
   ['_5flocal_5fshape_45',['_local_shape',['../structbaecon_1_1bvhar_1_1NgInits.html#a3a4d4fa9a5310404c71411c3d7e23e12',1,'baecon::bvhar::NgInits']]],
   ['_5flvol_46',['_lvol',['../structbaecon_1_1bvhar_1_1SvInits.html#aaada614667b5d9fb3867f9d05dbeca9b',1,'baecon::bvhar::SvInits']]],

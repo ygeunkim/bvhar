@@ -1,6 +1,15 @@
 <map id="baecon::bvhar::CtaVharIrf::CtaVharIrf" name="baecon::bvhar::CtaVharIrf::CtaVharIrf">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,193,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="241,29,379,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,39,228,39,228,45,194,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="275,31,268,21,272,11,286,5,310,3,339,6,351,15,348,20,337,11,310,8,288,10,276,15,273,20,280,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,72,193,117"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#ae3af6fee9acda988da9d934f64c8be55" title=" " alt="" coords="241,16,430,44"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,69,269,48,264,50,185,74"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1CtaIrf.html#a7819f8ee7175ef44c4a751fc79c9d8ed" title=" " alt="" coords="257,72,414,117"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="193,92,244,94,239,95,193,97"/>
+<area shape="rect" id="Node000007" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="267,140,404,168"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="190,115,266,136,260,136,189,120"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a1cc8b90f5ee5a3b9b02f0ead14875a09" title=" " alt="" coords="488,5,642,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,27,476,28,470,29,431,32"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcIrf.html#a01c91ccc3f9d6ea1d3a045b12fbdd6ab" title=" " alt="" coords="478,75,652,119"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="414,93,465,96,460,96,414,98"/>
+<area shape="rect" id="Node000006" href="$classbaecon_1_1bvhar_1_1ImpulseResponse.html#aa862596f82ed1331a0bd4eef0b36afb9" title=" " alt="" coords="700,75,937,119"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="653,94,687,97,682,97,653,100"/>
 </map>

@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::ssvs_scl_griddy" name="baecon::bvhar::ssvs_scl_griddy">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,156,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aef7460c7ead7043a4fb891cc0674dd7f" title=" " alt="" coords="204,5,355,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,23,190,23,190,28,156,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,28,156,72"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#aa2fc64d45215414c452602b743f29a81" title=" " alt="" coords="204,5,381,33"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="156,36,191,33,186,35,157,42"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#aef7460c7ead7043a4fb891cc0674dd7f" title=" " alt="" coords="217,57,368,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="156,58,204,66,199,67,156,63"/>
 </map>

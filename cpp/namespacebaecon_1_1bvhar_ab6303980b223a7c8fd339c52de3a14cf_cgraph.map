@@ -1,5 +1,9 @@
 <map id="baecon::bvhar::horseshoe_mn_sparsity" name="baecon::bvhar::horseshoe_mn_sparsity">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,195,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a33007008c2898151a5a21e940de369f5" title=" " alt="" coords="243,5,432,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="195,23,229,23,229,28,195,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,194,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a33007008c2898151a5a21e940de369f5" title=" " alt="" coords="242,5,430,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,25,229,27,224,28,194,30"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ada024aedcf06b830a6eb75a3b81bfd16" title=" " alt="" coords="478,14,685,42"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="430,25,465,28,460,28,431,30"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#af9f983f8b0af157c8da16b636eb87b6e" title=" " alt="" coords="733,5,875,50"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="686,25,721,28,715,28,686,30"/>
 </map>

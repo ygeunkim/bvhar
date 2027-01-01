@@ -1,7 +1,7 @@
 <map id="baecon::bvhar::MultiOls" name="baecon::bvhar::MultiOls">
-<area shape="rect" id="Node000001" title=" " alt="" coords="87,5,263,31"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1LltOls.html" title=" " alt="" coords="5,79,164,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,41,101,81,98,76,148,37"/>
-<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1QrOls.html" title=" " alt="" coords="188,79,347,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="202,37,254,76,251,81,199,41"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="88,5,263,33"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1LltOls.html" title=" " alt="" coords="5,81,164,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="150,43,102,83,99,78,144,44"/>
+<area shape="rect" id="Node000003" href="$classbaecon_1_1bvhar_1_1QrOls.html" title=" " alt="" coords="187,81,344,109"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="204,41,252,81,247,80,202,46"/>
 </map>

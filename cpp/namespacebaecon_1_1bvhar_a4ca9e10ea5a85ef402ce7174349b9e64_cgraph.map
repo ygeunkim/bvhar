@@ -1,5 +1,15 @@
 <map id="baecon::bvhar::jointdens_hyperparam" name="baecon::bvhar::jointdens_hyperparam">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,188,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a8b281fc02555cbd704448b963bee03a5" title=" " alt="" coords="236,5,415,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="189,23,222,23,222,28,189,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,92,187,137"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a8b281fc02555cbd704448b963bee03a5" title=" " alt="" coords="260,5,438,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="154,89,234,60,259,54,254,56,236,65,157,94"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#af14aeecad3d1d4138c3b2ec3ef0b13ce" title=" " alt="" coords="245,74,454,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="186,102,232,99,227,101,188,107"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#abd40b00e6af93486512226e227edca4a" title=" " alt="" coords="235,126,464,154"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="187,121,222,126,216,127,187,126"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#a4c2cfea77622fb2fea4b3e7c7262bb05" title=" " alt="" coords="249,178,450,206"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="155,135,235,162,268,174,263,174,234,168,154,140"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#aa17a078452dab1a9f54b54e077e20447" title=" " alt="" coords="514,126,698,154"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="464,137,501,139,496,140,465,142"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#a43515c0e35db827bb2d9df0cfa32cc81" title=" " alt="" coords="512,178,700,206"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="450,189,499,192,494,192,450,194"/>
 </map>

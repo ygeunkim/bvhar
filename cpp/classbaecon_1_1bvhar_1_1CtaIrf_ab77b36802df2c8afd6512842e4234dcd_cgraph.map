@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::CtaIrf::updateParams" name="baecon::bvhar::CtaIrf::updateParams">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,164,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="212,5,367,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,23,198,23,198,28,164,28"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,36,163,81"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="233,5,386,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,45,220,39,215,41,164,50"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a21da28fe7f455419deadc7b01c8a5ca4" title=" " alt="" coords="211,74,408,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="163,66,198,73,192,73,163,71"/>
 </map>

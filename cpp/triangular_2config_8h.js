@@ -9,6 +9,6 @@ var triangular_2config_8h =
     [ "baecon::bvhar::SparseRecords", "structbaecon_1_1bvhar_1_1SparseRecords.html", "structbaecon_1_1bvhar_1_1SparseRecords" ],
     [ "baecon::bvhar::LdltRecords", "structbaecon_1_1bvhar_1_1LdltRecords.html", "structbaecon_1_1bvhar_1_1LdltRecords" ],
     [ "baecon::bvhar::SvRecords", "structbaecon_1_1bvhar_1_1SvRecords.html", "structbaecon_1_1bvhar_1_1SvRecords" ],
-    [ "initialize_record", "triangular_2config_8h.html#a9ef5f90631596dddb979d92adc290fef", null ],
-    [ "initialize_record", "triangular_2config_8h.html#abcec991a2cda62869bdc8ef9792d1b19", null ]
+    [ "baecon::bvhar::initialize_record", "namespacebaecon_1_1bvhar.html#a9ef5f90631596dddb979d92adc290fef", null ],
+    [ "baecon::bvhar::initialize_record", "namespacebaecon_1_1bvhar.html#abcec991a2cda62869bdc8ef9792d1b19", null ]
 ];

@@ -1,8 +1,8 @@
 <map id="baecon::bvhar::MinnIrf::updateMovingAverage" name="baecon::bvhar::MinnIrf::updateMovingAverage">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,181,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a36e0bc21618d2e34fea196bf2e850fbd" title=" " alt="" coords="448,5,619,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="182,20,229,19,400,19,434,19,434,25,400,24,229,24,182,25"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a36697e6f2e30989c11bc9a2fc2bff113" title=" " alt="" coords="229,33,400,73"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="182,34,216,38,216,43,181,39"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="400,40,434,35,435,41,400,45"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,181,50"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a36e0bc21618d2e34fea196bf2e850fbd" title=" " alt="" coords="447,5,617,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="181,21,229,20,399,20,434,23,429,23,399,25,229,25,181,26"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a36697e6f2e30989c11bc9a2fc2bff113" title=" " alt="" coords="229,35,399,79"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="181,37,216,43,210,44,181,42"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="399,43,429,41,434,41,399,48"/>
 </map>

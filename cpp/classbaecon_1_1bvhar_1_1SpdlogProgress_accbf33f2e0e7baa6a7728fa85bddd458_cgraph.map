@@ -1,6 +1,5 @@
 <map id="baecon::bvhar::SpdlogProgress::SpdlogProgress" name="baecon::bvhar::SpdlogProgress::SpdlogProgress">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,22,228,62"/>
-<area shape="rect" id="Node000002" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="276,29,413,55"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="228,39,262,39,262,45,228,45"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="308,31,300,21,304,11,319,5,345,3,377,7,389,16,385,20,375,11,345,8,320,10,308,15,305,20,312,27"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,227,50"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1ProgressInterface.html#a9a507b74a78a1cd4f0c2e099302494ea" title=" " alt="" coords="275,5,510,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="227,25,262,28,256,28,227,30"/>
 </map>

@@ -1,5 +1,7 @@
 <map id="baecon::bvhar::SvForecaster::updateParams" name="baecon::bvhar::SvForecaster::updateParams">
-<area shape="rect" id="Node000001" title="Update members with corresponding MCMC draw." alt="" coords="5,5,212,45"/>
-<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="260,5,415,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="212,23,247,23,247,28,212,28"/>
+<area shape="rect" id="Node000001" title="Update members with corresponding MCMC draw." alt="" coords="5,36,211,81"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#abde3fd1276bbc8e8e023c2c6f20413f1" title=" " alt="" coords="281,5,434,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="211,43,268,38,262,40,212,48"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a21da28fe7f455419deadc7b01c8a5ca4" title=" " alt="" coords="259,74,456,102"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="211,68,246,74,240,74,211,73"/>
 </map>

@@ -1,5 +1,5 @@
 var svspillover_8h =
 [
-    [ "SvSpillover", "svspillover_8h.html#ae46be730772edd0f1462a9e71fcbed3f", null ],
-    [ "SvVharSpillover", "svspillover_8h.html#a8c59079530817dc3e5ecb55e62d8b45a", null ]
+    [ "baecon::bvhar::SvSpillover", "namespacebaecon_1_1bvhar.html#a48c0f3d5582cd2bdaafb776cec829fb9", null ],
+    [ "baecon::bvhar::SvVharSpillover", "namespacebaecon_1_1bvhar.html#abb70610817897fb414aa51df18d7babc", null ]
 ];

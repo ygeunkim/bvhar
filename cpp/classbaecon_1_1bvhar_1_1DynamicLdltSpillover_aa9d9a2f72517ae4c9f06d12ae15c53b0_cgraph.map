@@ -1,12 +1,19 @@
 <map id="baecon::bvhar::DynamicLdltSpillover::DynamicLdltSpillover" name="baecon::bvhar::DynamicLdltSpillover::DynamicLdltSpillover">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,232,45"/>
-<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1DynamicLdltSpillover.html#a9e83119dfa57dc4c5e63cdccba26bd70" title="Initialize every member of DynamicLdltSpillover" alt="" coords="280,5,484,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="232,23,266,23,266,28,232,28"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ae25ab83d511c6e244b77b42d67358527" title=" " alt="" coords="1009,11,1187,37"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="484,20,532,19,996,20,996,25,532,24,484,25"/>
-<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1DynamicLdltSpillover.html#a72accf076c0d8ac9f81435f0773647b5" title=" " alt="" coords="532,33,736,73"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="484,34,519,38,518,43,484,39"/>
-<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a790ed204db25c5c3ce3d5691f00175b8" title=" " alt="" coords="784,37,961,62"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="736,49,770,48,770,54,736,54"/>
-<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="961,37,995,33,996,38,962,42"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,231,75"/>
+<area shape="rect" id="Node000002" href="$classbaecon_1_1bvhar_1_1DynamicLdltSpillover.html#a9e83119dfa57dc4c5e63cdccba26bd70" title="Initialize every member of DynamicLdltSpillover." alt="" coords="279,31,482,75"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="231,50,266,52,261,54,231,56"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ae25ab83d511c6e244b77b42d67358527" title=" " alt="" coords="1028,6,1204,33"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="464,27,530,16,660,5,790,3,1015,12,1010,12,790,8,660,11,530,21,465,33"/>
+<area shape="rect" id="Node000004" href="$classbaecon_1_1bvhar_1_1DynamicLdltSpillover.html#a72accf076c0d8ac9f81435f0773647b5" title=" " alt="" coords="540,31,744,75"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="482,50,528,53,522,53,483,56"/>
+<area shape="rect" id="Node000006" href="$namespacebaecon_1_1bvhar.html#a42057ee6e3ab02cca50545f68301559b" title="Function to initialize McmcReg or McmcSv." alt="" coords="530,99,754,127"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="480,73,531,85,565,95,560,95,529,90,479,78"/>
+<area shape="rect" id="Node000005" href="$namespacebaecon_1_1bvhar.html#a790ed204db25c5c3ce3d5691f00175b8" title=" " alt="" coords="803,32,979,60"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="744,48,790,49,785,49,745,53"/>
+<area shape="poly" id="edge5_Node000005_Node000003" title=" " alt="" coords="979,33,1015,32,1009,32,980,38"/>
+<area shape="rect" id="Node000007" href="$namespacebaecon_1_1bvhar.html#ae227241db41c3611c85e6f07826f5834" title="Function to initialize ShrinkageUpdater." alt="" coords="802,88,980,133"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="755,109,789,111,784,111,755,114"/>
+<area shape="rect" id="Node000008" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="1048,126,1184,153"/>
+<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="701,125,803,142,891,146,980,142,1030,143,1035,143,980,148,891,151,802,148,701,130"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="980,119,1035,129,1029,129,980,124"/>
 </map>

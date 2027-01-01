@@ -1,7 +1,9 @@
 <map id="baecon::bvhar::SvRecords::returnSvRecords" name="baecon::bvhar::SvRecords::returnSvRecords">
-<area shape="rect" id="Node000001" title="Return SvRecords" alt="" coords="5,37,196,77"/>
-<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1SvRecords.html#ad61c8f6ed4deacc38404ef59dd2d4625" title=" " alt="" coords="244,5,435,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="196,42,230,37,231,43,197,47"/>
-<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#ad137bcdf4655b746f69c7b509a771708" title=" " alt="" coords="266,69,413,109"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="197,67,252,75,252,80,196,73"/>
+<area shape="rect" id="Node000001" title="Return SvRecords." alt="" coords="5,40,195,85"/>
+<area shape="rect" id="Node000002" href="$structbaecon_1_1bvhar_1_1SvRecords.html#ad61c8f6ed4deacc38404ef59dd2d4625" title=" " alt="" coords="243,5,432,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="194,46,230,43,224,44,196,51"/>
+<area shape="rect" id="Node000004" href="$namespacebaecon_1_1bvhar.html#ad137bcdf4655b746f69c7b509a771708" title=" " alt="" coords="264,75,410,119"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="195,74,251,84,246,84,195,79"/>
+<area shape="rect" id="Node000003" href="$structbaecon_1_1bvhar_1_1RegRecords.html#aeee42a73572c038c9b7811e33a611294" title=" " alt="" coords="480,5,678,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="432,25,467,27,462,28,433,30"/>
 </map>

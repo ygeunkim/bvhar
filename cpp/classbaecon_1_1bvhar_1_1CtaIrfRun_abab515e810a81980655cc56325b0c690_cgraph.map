@@ -1,0 +1,12 @@
+<map id="baecon::bvhar::CtaIrfRun::CtaIrfRun" name="baecon::bvhar::CtaIrfRun::CtaIrfRun">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,69,188,114"/>
+<area shape="rect" id="Node000002" href="$namespacebaecon_1_1bvhar.html#a9eb5dd3acc816b1e82e9a129afaee5c2" title=" " alt="" coords="247,35,424,79"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="188,76,234,71,229,73,189,81"/>
+<area shape="rect" id="Node000005" href="$classbaecon_1_1bvhar_1_1McmcIrfRun.html#a08d6ad60bcb00979418f7d70b3510a3d" title=" " alt="" coords="236,104,435,149"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="188,102,223,109,217,110,188,108"/>
+<area shape="rect" id="Node000003" href="$namespacebaecon_1_1bvhar.html#a9ef5f90631596dddb979d92adc290fef" title="Initialize MCMC record used in forecast classes." alt="" coords="483,5,660,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="424,43,470,40,465,41,425,49"/>
+<area shape="rect" id="Node000004" href="$namespacestd.html#a03d5ca705e3360c607bf2586e9a9de3b" title=" " alt="" coords="708,44,845,72"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="424,58,483,60,660,60,695,61,690,62,660,65,483,65,425,63"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="661,38,696,46,691,46,660,44"/>
+</map>

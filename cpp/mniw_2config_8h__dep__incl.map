@@ -1,11 +1,11 @@
 <map id="config.h" name="config.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="115,5,189,31"/>
-<area shape="rect" id="Node000002" href="$minnesota_8h.html" title=" " alt="" coords="101,79,203,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,44,155,79,149,79,149,44"/>
-<area shape="rect" id="Node000003" href="$bayes_2mniw_2forecaster_8h.html" title=" " alt="" coords="5,152,104,177"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="127,114,72,154,69,150,124,110"/>
-<area shape="rect" id="Node000004" href="$bayes_2mniw_2irf_8h.html" title=" " alt="" coords="129,152,175,177"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="155,118,155,152,149,152,149,118"/>
-<area shape="rect" id="Node000005" href="$bayes_2mniw_2spillover_8h.html" title=" " alt="" coords="199,152,289,177"/>
-<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="179,110,231,150,227,154,176,114"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="114,5,187,33"/>
+<area shape="rect" id="Node000002" href="$minnesota_8h.html" title=" " alt="" coords="99,81,202,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="152,47,153,81,148,80,149,51"/>
+<area shape="rect" id="Node000003" href="$bayes_2mniw_2forecaster_8h.html" title=" " alt="" coords="5,157,104,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="124,118,73,158,70,154,119,119"/>
+<area shape="rect" id="Node000004" href="$bayes_2mniw_2irf_8h.html" title=" " alt="" coords="127,157,174,184"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="152,123,153,158,148,155,149,126"/>
+<area shape="rect" id="Node000005" href="$bayes_2mniw_2spillover_8h.html" title=" " alt="" coords="198,157,287,184"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="180,116,229,156,224,156,178,121"/>
 </map>

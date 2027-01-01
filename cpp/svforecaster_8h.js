@@ -1,7 +1,7 @@
 var svforecaster_8h =
 [
-    [ "SvVarForecaster", "svforecaster_8h.html#aa561a68c952e3b2a4671da3fbefdde5d", null ],
-    [ "SvVharForecaster", "svforecaster_8h.html#a17d63461067a26cb865eb89f83655fb6", null ],
-    [ "SvVarSelectForecaster", "svforecaster_8h.html#a019c9bae0f5dc2468322f2224586e926", null ],
-    [ "SvVharSelectForecaster", "svforecaster_8h.html#a7f4b613caa7123e9c464041b4d60b8e8", null ]
+    [ "baecon::bvhar::SvVarForecaster", "namespacebaecon_1_1bvhar.html#a43aacd0b16529d823c44d164b5955c03", null ],
+    [ "baecon::bvhar::SvVharForecaster", "namespacebaecon_1_1bvhar.html#a895e663ede5c9e782cf9acfe146b5f82", null ],
+    [ "baecon::bvhar::SvVarSelectForecaster", "namespacebaecon_1_1bvhar.html#a973886280b8472b3505b9447319a462d", null ],
+    [ "baecon::bvhar::SvVharSelectForecaster", "namespacebaecon_1_1bvhar.html#aa8d955da57a6af95b15b1d9a55d7c1b3", null ]
 ];
