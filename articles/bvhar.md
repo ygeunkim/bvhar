@@ -413,47 +413,47 @@ BVAR(p).
 #> ====================================================
 #> Matrix Normal Mean for A1 part:
 #>           GVZCLS_1  OVXCLS_1  EVZCLS_1  VXFXICLS_1
-#> GVZCLS      1.8410  -0.00629   -0.0109     -0.0184
-#> OVXCLS      0.0155   0.14310    0.0826      0.0317
-#> EVZCLS     -0.0069  -0.01950    1.9407     -0.0151
-#> VXFXICLS    0.0197   0.01349    0.0267      0.0545
+#> GVZCLS      2.2341  -0.00917   -0.0147     -0.0249
+#> OVXCLS      0.0143   0.14450    0.0762      0.0296
+#> EVZCLS     -0.0084  -0.02641    2.2595     -0.0187
+#> VXFXICLS    0.0181   0.01376    0.0248      0.0515
 #> 
 #> 
 #> Matrix Normal Mean for A2 part:
 #>           GVZCLS_2  OVXCLS_2  EVZCLS_2  VXFXICLS_2
-#> GVZCLS    -0.01058  -0.00147  -0.00267    -0.00446
-#> OVXCLS     0.00392   0.03296   0.02050     0.00775
-#> EVZCLS    -0.00169  -0.00490  -0.00658    -0.00372
-#> VXFXICLS   0.00485   0.00329   0.00660     0.01070
+#> GVZCLS    -0.01393  -0.00214  -0.00360    -0.00605
+#> OVXCLS     0.00361   0.03331   0.01893     0.00723
+#> EVZCLS    -0.00206  -0.00663  -0.00809    -0.00462
+#> VXFXICLS   0.00446   0.00336   0.00613     0.00997
 #> 
 #> 
 #> Matrix Normal Mean for A3 part:
-#>            GVZCLS_3  OVXCLS_3  EVZCLS_3  VXFXICLS_3
-#> GVZCLS    -0.004466  -0.00059  -0.00116    -0.00195
-#> OVXCLS     0.001739   0.01452   0.00905     0.00340
-#> EVZCLS    -0.000737  -0.00218  -0.00286    -0.00161
-#> VXFXICLS   0.002094   0.00141   0.00289     0.00455
+#>            GVZCLS_3   OVXCLS_3  EVZCLS_3  VXFXICLS_3
+#> GVZCLS    -0.005891  -0.000855  -0.00156    -0.00264
+#> OVXCLS     0.001598   0.014671   0.00835     0.00317
+#> EVZCLS    -0.000897  -0.002952  -0.00353    -0.00200
+#> VXFXICLS   0.001924   0.001435   0.00269     0.00424
 #> 
 #> 
 #> Matrix Normal Mean for A4 part:
 #>            GVZCLS_4   OVXCLS_4   EVZCLS_4  VXFXICLS_4
-#> GVZCLS    -0.002405  -0.000296  -0.000633   -0.001063
-#> OVXCLS     0.000984   0.008110   0.005057    0.001923
-#> EVZCLS    -0.000408  -0.001231  -0.001587   -0.000887
-#> VXFXICLS   0.001139   0.000760   0.001609    0.002450
+#> GVZCLS    -0.003180  -0.000430  -0.000852    -0.00145
+#> OVXCLS     0.000904   0.008196   0.004670     0.00179
+#> EVZCLS    -0.000496  -0.001665  -0.001955    -0.00110
+#> VXFXICLS   0.001047   0.000775   0.001495     0.00228
 #> 
 #> 
 #> Matrix Normal Mean for A5 part:
 #>            GVZCLS_5   OVXCLS_5   EVZCLS_5  VXFXICLS_5
-#> GVZCLS    -0.001486  -0.000172  -0.000395   -0.000675
-#> OVXCLS     0.000638   0.005164   0.003217    0.001240
-#> EVZCLS    -0.000256  -0.000787  -0.001002   -0.000561
-#> VXFXICLS   0.000708   0.000475   0.001020    0.001518
+#> GVZCLS    -0.001968  -0.000249  -0.000531   -0.000917
+#> OVXCLS     0.000586   0.005218   0.002970    0.001157
+#> EVZCLS    -0.000311  -0.001065  -0.001234   -0.000698
+#> VXFXICLS   0.000651   0.000485   0.000947    0.001415
 #> 
 #> 
 #> Matrix Normal Mean for constant part:
 #>   GVZCLS    OVXCLS    EVZCLS  VXFXICLS  
-#>   -14.03     20.05     -6.87     21.48  
+#>   -20.73     20.19     -9.27     21.65  
 #> 
 #> 
 #> dim(Matrix Normal precision matrix):
@@ -464,10 +464,10 @@ BVAR(p).
 #> ====================================================
 #> IW scale matrix:
 #>           GVZCLS  OVXCLS  EVZCLS  VXFXICLS
-#> GVZCLS     10866   -3213    1616     -4014
-#> OVXCLS     -3213   76402  -10865      7882
-#> EVZCLS      1616  -10865    3758     -3496
-#> VXFXICLS   -4014    7882   -3496     11242
+#> GVZCLS     21539   -4790    3032     -6007
+#> OVXCLS     -4790   76385  -14593      7948
+#> EVZCLS      3032  -14593    6570     -4730
+#> VXFXICLS   -6007    7948   -4730     11316
 #> 
 #> IW degrees of freedom:
 #> [1] 887
@@ -709,31 +709,31 @@ version.
 #> ====================================================
 #> Matrix Normal Mean for day:
 #>           GVZCLS_day  OVXCLS_day  EVZCLS_day  VXFXICLS_day
-#> GVZCLS       0.07291     0.00337      0.0292        0.0328
-#> OVXCLS       0.02045     0.09704      0.2546        0.0547
-#> EVZCLS       0.00776     0.01243      0.0843        0.0244
-#> VXFXICLS     0.02559     0.00774      0.0720        0.0872
+#> GVZCLS      8.164959     -0.1058      -1.550     -0.039112
+#> OVXCLS      0.000652      0.5359       0.490      0.000438
+#> EVZCLS     -0.005925     -0.3117       5.455     -0.013390
+#> VXFXICLS    0.005035      0.0119       0.469      0.021374
 #> 
 #> 
 #> Matrix Normal Mean for week:
 #>           GVZCLS_week  OVXCLS_week  EVZCLS_week  VXFXICLS_week
-#> GVZCLS        0.01458     0.000661       0.0068        0.00789
-#> OVXCLS        0.00522     0.021395       0.0629        0.01341
-#> EVZCLS        0.00185     0.003101       0.0180        0.00587
-#> VXFXICLS      0.00609     0.001802       0.0176        0.01775
+#> GVZCLS      -0.024276      0.00958       -0.348      -0.009343
+#> OVXCLS       0.000149      0.12604        0.121       0.000105
+#> EVZCLS      -0.001340     -0.07937       -0.662      -0.003156
+#> VXFXICLS     0.001191     -0.00083        0.114       0.002589
 #> 
 #> 
 #> Matrix Normal Mean for month:
 #>           GVZCLS_month  OVXCLS_month  EVZCLS_month  VXFXICLS_month
-#> GVZCLS        0.005438      8.96e-05       0.00256         0.00309
-#> OVXCLS        0.002756      9.03e-03       0.02614         0.00576
-#> EVZCLS        0.000754      1.42e-03       0.00742         0.00232
-#> VXFXICLS      0.002345      7.13e-04       0.00731         0.00584
+#> GVZCLS       -8.87e-03       0.05109       -0.1094       -3.61e-03
+#> OVXCLS        9.68e-05       0.05061        0.0490        5.45e-05
+#> EVZCLS       -4.53e-04      -0.04263       -0.2630       -1.17e-03
+#> VXFXICLS      4.52e-04      -0.00346        0.0479        8.13e-04
 #> 
 #> 
 #> Matrix Normal Mean for constant part:
 #>   GVZCLS    OVXCLS    EVZCLS  VXFXICLS  
-#>    15.03     19.38      6.52     20.15  
+#>  -109.79      2.22    -18.78     18.04  
 #> 
 #> 
 #> dim(Matrix Normal precision matrix):
@@ -744,10 +744,10 @@ version.
 #> ====================================================
 #> IW scale matrix:
 #>           GVZCLS  OVXCLS  EVZCLS  VXFXICLS
-#> GVZCLS     10904    3423    1337      4361
-#> OVXCLS      3423   80102   11324      7283
-#> EVZCLS      1337   11324    3343      3222
-#> VXFXICLS    4361    7283    3222     10439
+#> GVZCLS    618183   -3508   34620    -29090
+#> OVXCLS     -3508   19593  -10648       699
+#> EVZCLS     34620  -10648   62419    -10260
+#> VXFXICLS  -29090     699  -10260      9419
 ```
 
 This model is `bvharmn` class.
@@ -853,31 +853,31 @@ fit_bvhar_v2
 #> ====================================================
 #> Matrix Normal Mean for day:
 #>           GVZCLS_day  OVXCLS_day  EVZCLS_day  VXFXICLS_day
-#> GVZCLS       0.52478   -0.000279     0.00182        0.0025
-#> OVXCLS       0.01695    0.165721     0.26217        0.0515
-#> EVZCLS       0.00619    0.009255     0.17639        0.0231
-#> VXFXICLS     0.01971    0.005277     0.06963        0.1950
+#> GVZCLS       1.08018    -0.00491     -0.0345       -0.0388
+#> OVXCLS       0.01482     0.17999      0.2377        0.0511
+#> EVZCLS       0.00547     0.01132      0.1702        0.0231
+#> VXFXICLS     0.01834     0.00686      0.0677        0.1751
 #> 
 #> 
 #> Matrix Normal Mean for week:
 #>           GVZCLS_week  OVXCLS_week  EVZCLS_week  VXFXICLS_week
-#> GVZCLS        0.26062    -0.000135    -0.000066        0.00033
-#> OVXCLS        0.00428     0.066111     0.064682        0.01259
-#> EVZCLS        0.00145     0.002304     0.068420        0.00553
-#> VXFXICLS      0.00463     0.001208     0.016879        0.07801
+#> GVZCLS        0.50775     -0.00116     -0.00895       -0.00990
+#> OVXCLS        0.00373      0.06961      0.05862        0.01248
+#> EVZCLS        0.00128      0.00282      0.06692        0.00554
+#> VXFXICLS      0.00432      0.00157      0.01644        0.06705
 #> 
 #> 
 #> Matrix Normal Mean for month:
 #>           GVZCLS_month  OVXCLS_month  EVZCLS_month  VXFXICLS_month
-#> GVZCLS        0.173448     -7.11e-05     -0.000194       -4.55e-05
-#> OVXCLS        0.002253      4.01e-02      0.026830        5.41e-03
-#> EVZCLS        0.000589      1.05e-03      0.040898        2.17e-03
-#> VXFXICLS      0.001766      4.74e-04      0.006975        4.44e-02
+#> GVZCLS        0.373067     -0.000278      -0.00368        -0.00427
+#> OVXCLS        0.001951      0.041573       0.02431         0.00536
+#> EVZCLS        0.000518      0.001292       0.04028         0.00218
+#> VXFXICLS      0.001649      0.000618       0.00680         0.03882
 #> 
 #> 
 #> Matrix Normal Mean for constant part:
 #>   GVZCLS    OVXCLS    EVZCLS  VXFXICLS  
-#>     0.66     15.38      5.14     15.32  
+#>   -15.70     15.20      5.15     16.22  
 #> 
 #> 
 #> dim(Matrix Normal precision matrix):
@@ -888,8 +888,8 @@ fit_bvhar_v2
 #> ====================================================
 #> IW scale matrix:
 #>           GVZCLS  OVXCLS  EVZCLS  VXFXICLS
-#> GVZCLS      1213     145     161       500
-#> OVXCLS       145   55024    7595      4638
-#> EVZCLS       161    7595    2267      2055
-#> VXFXICLS     500    4638    2055      6749
+#> GVZCLS     11742   -2971    -903     -3035
+#> OVXCLS     -2971   53887    7475      4832
+#> EVZCLS      -903    7475    2261      2163
+#> VXFXICLS   -3035    4832    2163      7379
 ```
